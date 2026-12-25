@@ -1,10 +1,10 @@
 {
-    "lastUpdated": "2026-09-24",
-    "version": "1.21.7",
-    "releaseNotes": "v1.21.7: call audio update. Calls now use Android's standard voice-call audio path on every phone, so the other side no longer hears their own echo on loudspeaker or earpiece, and your voice comes through clearly. Please update — it improves calls for both you and the people you talk to.",
+    "lastUpdated": "2026-12-25",
+    "version": "1.22.0",
+    "releaseNotes": "v1.22.0: reliability, speed and safety update. Faster reconnects after a network drop, quicker call setup, and a smoother app while files are sending. Fixes: retrying a failed upload, forwarded photos and videos that would not open, calling again right after cancelling, two phones calling each other at once, a video-call crash on some phones, and blocked contacts still notifying. Your chats and key are no longer included in phone backups. Please update.",
     "buildType": "release",
-    "versionCode": 245,
-    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v1.21.7.apk",
-    "size": 69405611,
-    "md5": "e06083106da5b568063d612fb71018eb"
+    "versionCode": 246,
+    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v1.22.0.apk",
+    "size": 69422111,
+    "md5": "9ab81bea129b51a9d9ab64b64d8af824"
 }
