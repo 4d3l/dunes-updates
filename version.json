@@ -1,10 +1,10 @@
 {
-    "lastUpdated": "2026-12-25",
-    "version": "1.22.0",
-    "releaseNotes": "v1.22.0: reliability, speed and safety update. Faster reconnects after a network drop, quicker call setup, and a smoother app while files are sending. Fixes: retrying a failed upload, forwarded photos and videos that would not open, calling again right after cancelling, two phones calling each other at once, a video-call crash on some phones, and blocked contacts still notifying. Your chats and key are no longer included in phone backups. Please update.",
+    "lastUpdated": "2026-12-28",
+    "version": "1.22.1",
+    "releaseNotes": "v1.22.1: call fix. When a call woke Dunes from sleep and you answered from your car or a Bluetooth device without opening the app, your microphone could go silent while the screen was off. Fixed. Please update.",
     "buildType": "release",
-    "versionCode": 246,
-    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v1.22.0.apk",
-    "size": 69422111,
-    "md5": "9ab81bea129b51a9d9ab64b64d8af824"
+    "versionCode": 247,
+    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v1.22.1.apk",
+    "size": 69421883,
+    "md5": "70152830b1300116fd977297ab584c30"
 }
