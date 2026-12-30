@@ -1,0 +1,12 @@
+{
+    "lastUpdated": "2026-12-30",
+    "version": "2.0.0",
+    "releaseNotes": "v2.0.0: Dunes 2.0. Group chats (name, picture, admins, up to 250 people) with everything one-to-one chats have. Group voice and video calls, and you can add people to any call. Much stronger security: new encryption with fresh keys for every message, your identity key locked in the phone's secure hardware, chats encrypted on the phone, signed updates, optional hidden message previews and screenshot blocking, and a safety number to verify a contact. Please update.",
+    "buildType": "release",
+    "versionCode": 250,
+    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v2.0.0.apk",
+    "size": 71142862,
+    "md5": "3fdf777cccfd24efe7d53cbb7072185e",
+    "sha256": "2e35279103d9bc946daf1b18c4f38ac3c6d9c7a32ce78b6c2ebac48b914018f9",
+    "sig": "4GWPmjaYn39/yrKoNB2vC07CDLFIHrNE+lzDPh4wc0NdkL23fGxEEog8hMzKFog//eVQBB7rsP5GBjNt8bdMCw=="
+}
