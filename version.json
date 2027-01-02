@@ -1,12 +1,12 @@
 {
-    "lastUpdated": "2026-12-30",
-    "version": "2.0.1",
-    "releaseNotes": "v2.0.1: group video calls now show everyone in upright rectangles (4, 6 or 8) that adjust as people join and leave, with a plus to add someone. With two people the call looks like a normal one-to-one call again. New button to switch between front and back camera in group calls.",
+    "lastUpdated": "2027-01-02",
+    "version": "2.0.2",
+    "releaseNotes": "Incoming calls ring right away on a locked or sleeping phone, without waiting for the app to open. The notification now says Incoming call while it rings. Better call diagnostics.",
     "buildType": "release",
-    "versionCode": 251,
-    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v2.0.1.apk",
-    "size": 71146958,
-    "md5": "9d1e583752e30ebd7adf0c13e83d74c2",
-    "sha256": "f5880c946f38fc7bff2753ba92c4459e0c6fa2dae190604d615e9018fef57377",
-    "sig": "tN1mAgkccojiN9woXqogujhvLtTLAD+oKLPfs66C5vqSjO0S50rnUO6wPavdKxj6FAvkwHaJTzKxNScHLi/zAw=="
+    "versionCode": 252,
+    "apkUrl": "https://raw.githubusercontent.com/4d3l/dunes-updates/main/dunes_v2.0.2.apk",
+    "size": 71167438,
+    "md5": "bed571879de6041772c728470e087f5d",
+    "sha256": "2f4ad3cec29e7f9269bb59ed70a7121938e029ad72ce98ca7407b7b6f9309929",
+    "sig": "XnunhgZdNcq2i5+2BaE/UDV1OfDtSoX4ljK3YSSIOCIWvFpu4XGk3wbckUsyEpiVAhaR2KZ2idc8bpG1CFLSBQ=="
 }
